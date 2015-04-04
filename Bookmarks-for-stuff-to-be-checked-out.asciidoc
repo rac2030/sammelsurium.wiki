@@ -1,0 +1,41 @@
+Stuff I wanted once to checkout but did not have the time yet...
+
+= Selenium =
+* https://github.com/andrebrov/WebdriverPlatform/blob/master/src/main/java/org/freespace/testingplatform/webdriver/utils/EventsUtils.java
+* https://github.com/barancev/webdriver-extensions
+** https://github.com/barancev/webdriver-extensions/blob/master/webdriver-logging-wrapper/src/main/java/ru/stqa/selenium/wrapper/LoggingWrapper.java
+** https://github.com/barancev/webdriver-extensions/blob/master/webdriver-implicit-wait-wrapper/src/main/java/ru/stqa/selenium/wait/ClientSideImplicitWaitWrapper.java
+** https://github.com/barancev/webdriver-extensions/blob/master/webdriver-wrapper/src/test/java/ru/stqa/selenium/wrapper/StaleTolerantWrapperTest.java
+* https://github.com/webdriverextensions/webdriverextensions
+* https://github.com/vorburger/webdriver-reporting/blob/master/webdriver-reporting/src/main/java/ch/vorburger/webdriver/reporting/LoggingWebDriverEventListener.java
+* https://github.com/vorburger/mifosx-ui-selenium-webdriver-tests/blob/master/src/test/java/ch/vorburger/webdriver/utils/AbstractPage.java
+* https://github.com/sayems/WebDriver
+* https://github.com/OpenCorrelate/selenium-xuggle-webdriver
+* https://github.com/atzn/webdriverhelper/blob/master/src/main/java/helper/WebDriverHelper.java
+* https://github.com/yujunliang/seleniumcapsules
+* https://github.com/wiselenium/wiselenium
+* https://github.com/Datameer-Inc/webdriver-goodies/blob/master/src/main/java/datameer/webdriver/goodies/NotYetImplemented.java
+* https://github.com/goldoraf/bdd-webdriver
+* https://github.com/rochapaulo/webdriver-ext
+* https://github.com/yandex-qatools/ashot
+* https://github.com/springer-opensource/omelet/blob/developer/omelet-core/src/main/java/omelet/common/ExpectedConditionExtended.java
+* https://github.com/arquillian/arquillian-graphene
+* https://github.com/sayems/Keyword-Driven-Framework
+* https://github.com/sayems/Page-Factory/tree/master/src/main/java/com/sayem/selenium/pages
+* http://finraos.github.io/JTAF-ExtWebDriver/index.html
+* https://github.com/sayems/Hybrid-Framework
+* https://github.com/dev9com/testng-webdriver
+* https://github.com/bsnape/webdriver-highlight
+* https://github.com/michal-lipski/page-objects-webdriver/blob/master/src/test/java/com/example/pageobjects/GitHubPage.java
+
+== Sikuli / AutoIT ==
+* https://github.com/enix12enix/sikuli-remote-control
+* https://autumnator.wordpress.com/2011/12/22/autoit-sikuli-and-other-tools-with-selenium-grid/
+* https://github.com/RaiMan/SikuliX-2014/
+* https://github.com/atinfo/at.info-knowledge-base/blob/master/functional%20test%20automation/sikuli/Java%20Sikuli%20WebDriver%20Examples/src/main/java/info/testing/automated/sikuli/entities/IImageElement.java
+* https://bitbucket.org/doubleshow/sikuli-webdriver/src/d95f76b6327fad470eaf3d01b890a1e1c6d53da2/src/main/java/org/sikuli/webdriver/WebDriverScreen.java?at=master
+* https://code.google.com/p/sikuli-api/wiki/ScreenRegion
+= Windows automation =
+* https://github.com/apetrovskiy/STUPS/tree/master/UIA
+
+
