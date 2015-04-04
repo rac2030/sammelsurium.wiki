@@ -27,15 +27,83 @@ Stuff I wanted once to checkout but did not have the time yet...
 * https://github.com/dev9com/testng-webdriver
 * https://github.com/bsnape/webdriver-highlight
 * https://github.com/michal-lipski/page-objects-webdriver/blob/master/src/test/java/com/example/pageobjects/GitHubPage.java
+* https://github.com/yandex-qatools
+** https://github.com/yandex-qatools/matchers-java
+** https://github.com/yandex-qatools/htmlelements
+** https://github.com/yandex-qatools/actions
+* https://github.com/wannessels/webdriver-util/tree/master/src/main/java/be/wannes/webdriverutil
+* https://github.com/SDLLanguageTechnologies/Testy
+* https://github.com/lukas-krecan/javafx-webview-webdriver
+* https://github.com/nurous/angular-webdriver-async/tree/master/src/test/java/helpers
+* https://github.com/violinlakshmi/ODL-WebDriver/blob/master/webdriver/src/main/java/endtoendtests/webdriver/util/ElementMapper.java
+* https://github.com/Vairavinesh/BestbuySeleniumWebdriver/tree/master/src/main/java/com/bestbuy/utaf/util
+* https://github.com/eeichinger/performance-test-demo-basic
+* https://github.com/stuforbes/adriver/tree/master/src/main/java/uk/co/stfo/adriver
+* https://github.com/djangofan/FluentPageObject
+* https://github.com/ggasoftware/gga-selenium-framework
+* https://github.com/yandex-qatools/postgresql-embedded
+* https://github.com/jatalahd/WebDriverLibrary/blob/master/src/main/java/org/robotframework/webdriverlibrary/WebDriverKeywords.java
+* https://github.com/webdriverextensions/webdriverextensions-maven-report-plugin
+* https://github.com/zzhengjian/WebDriverDebugTool/blob/master/WebDriverDebugTool/src/com/browser/debug/DebugWebElement.java
+* https://github.com/xirkus/shelob/blob/master/src/main/java/shelob/core/elements/Element.java
+* https://github.com/Twaldigas/java-selenium-2-helper/blob/master/src/main/java/de/twaldigas/selenium2/SeleniumHelper.java
+* https://github.com/fudax/selenium_recorder
+* https://github.com/siwaa/PageFactory/blob/master/PageFactory/src/org/shopclues/setup/TestUtils.java
+* https://github.com/ProtoTest/AppDriver/blob/master/appdriver-core/src/main/java/com/prototest/appdriver/WebElement.java
+* https://github.com/trafik25/Glacier/tree/master/Actions%20Class
+* https://github.com/mairbek/webelement-wrappers/blob/master/src/main/java/com/github/webelement/wrappers/table/Table.java
+* https://github.com/neurites/seleniumAccessibility
+* https://github.com/jhc-systems/redsniff
+* https://github.com/daniv/JFramework/tree/master/Utilities/src/main/java/com/framework/utils
+* https://github.com/rbutenuth/RobotWebDriver/tree/master/src/main/java/de/codecentric/jrobot
+* https://github.com/qooxdoo/qxwebdriver-java
+* https://github.com/timboudreau/giulius-selenium-tests/blob/master/selenium/src/main/java/com/mastfrog/selenium/Utils.java
+* https://github.com/angmar7772/OpenWD/tree/master/src/main/java/com/dohnala/selenium/webdriver/locator
+* https://github.com/anatoliysokolov/SeleniumWD
+* https://github.com/jagdeepjain/datetimepicker-ui-test/blob/master/src/main/java/org/datetimepicker/examples/ui/TimePickerExamplesPage.java
+* https://github.com/basavaraj1985/Dolphin
+* https://github.com/MariusVolkhart/Selenium-utils/blob/master/src/com/volkhart/selenium/util/Window.java
+* https://github.com/mmichaelis/selenium-extension
+* https://github.com/jekhardt/OpenWebDriver/tree/master/src/main/java/org/qe4j/web
+* https://github.com/floit-org/floit.org/blob/master/floit-waf/src/org/floit/waf/utils/PropertyManager.java
+* https://github.com/bertvanbrakel/bertvanbrakel-pageobject/tree/master/src/main/java/com/bertvanbrakel/pageobject
+* https://github.com/jivesoftware/jive-selenium-pages-framework/tree/master/src/main/java/com/jivesoftware/selenium/pagefactory/framework
+* https://github.com/SenhorCastor/InspectorGadget
+* https://github.com/stuforbes/substeps-adriver
+* https://github.com/IntelligentSigma/selenium-test-automation-framework/tree/master/src/main/java/org/IntelligentSigma/selenium/helpers
+* https://github.com/testingsteve/wisard
+* https://github.com/IntelligentSigma/selenium-common-library/blob/master/src/main/java/org/IntelligentSigma/selenium/BaseSeleniumPage.java
+* https://github.com/TatsuoWatanabe/seleniumUtility/blob/master/src/util/base/Selector.java
+* http://blog.bahwancybertek.com/html5-canvas-automation-using-selenium-webdriver/
+* http://paypal.github.io/SeLion/html/documentation.html#pageyaml
+* https://github.com/MachinePublishers/jBrowserDriver
+* http://automationtestingutilities.blogspot.ch/p/blog-page_23.html?showComment=1414786043463
+* http://automationtestingutilities.blogspot.in/2014/06/CreatingNewDefectNewRunAttachingFilesAddSteps.html
+* http://automationtestingutilities.blogspot.in/p/blog-page_11.html
+
 
 == Sikuli / AutoIT ==
+* https://github.com/edno/sikuli-webdriver
 * https://github.com/enix12enix/sikuli-remote-control
 * https://autumnator.wordpress.com/2011/12/22/autoit-sikuli-and-other-tools-with-selenium-grid/
 * https://github.com/RaiMan/SikuliX-2014/
 * https://github.com/atinfo/at.info-knowledge-base/blob/master/functional%20test%20automation/sikuli/Java%20Sikuli%20WebDriver%20Examples/src/main/java/info/testing/automated/sikuli/entities/IImageElement.java
 * https://bitbucket.org/doubleshow/sikuli-webdriver/src/d95f76b6327fad470eaf3d01b890a1e1c6d53da2/src/main/java/org/sikuli/webdriver/WebDriverScreen.java?at=master
 * https://code.google.com/p/sikuli-api/wiki/ScreenRegion
+
 = Windows automation =
 * https://github.com/apetrovskiy/STUPS/tree/master/UIA
 
+= various java =
+* https://github.com/kohsuke/args4j
+* https://github.com/saden1/hk2-testng/blob/master/src/main/java/com/github/saden1/hk2testng/HK2TestListenerAdapter.java
 
+= AspectJ =
+* http://www.jcabi.com/xref/com/jcabi/aspects/aj/MethodLogger.html
+* https://code.google.com/p/aoplib4j/wiki/TransformAssertToVerifyForTests
+* https://code.google.com/p/aoplib4j/wiki/PolicyEnforcementHowTo
+* https://code.google.com/p/aoplib4j/wiki/FailureHandlingHowTo
+
+= data processing =
+* https://spark.apache.org/
+* http://flink.apache.org/
